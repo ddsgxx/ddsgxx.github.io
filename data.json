@@ -591,7 +591,14 @@
     "note": "",
     "url": "https://q.yingjiesheng.com/pc/personal?tabId=2&partner=wspcsucceedb1",
     "group": "银河",
-    "todos": []
+    "todos": [
+      {
+        "id": "td_new_1796973606588_0",
+        "type": "面试",
+        "due": "2026-12-16",
+        "dueTime": "15:30"
+      }
+    ]
   },
   {
     "id": "1791525353703",
