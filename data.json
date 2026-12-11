@@ -1588,7 +1588,14 @@
     "note": "",
     "url": "https://xiaoyuan.zhaopin.com/scrd/delivery/record",
     "group": "联通",
-    "todos": []
+    "todos": [
+      {
+        "id": "td_new_1796973657583_0",
+        "type": "面试",
+        "due": "2026-12-14",
+        "dueTime": "10:21"
+      }
+    ]
   },
   {
     "id": "1789528487475",
